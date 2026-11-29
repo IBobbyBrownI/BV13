@@ -1,0 +1,154 @@
+﻿---
+import '../../style.css';
+import '../../storefront.css';
+import '../../editorial.css';
+
+const path = Astro.url.pathname;
+if (!/^\/(?:catalog|compare|cart|product\/[a-z0-9-]+)?\/?$/.test(path)) {
+  return new Response('Страница не найдена', { status: 404 });
+}
+
+const home = path === '/';
+const titles = { '/catalog': 'Каталог', '/compare': 'Сравнение', '/cart': 'Корзина' };
+const collections = [
+  {name:'iPhone', detail:'Смартфоны', image:'iphone-18-pro.webp'},
+  {name:'AirPods', detail:'Наушники', image:'airpods-pro-3-studio.webp'},
+  {name:'iPad', detail:'Планшеты', image:'ipad-air-2025.webp'},
+  {name:'Mac', detail:'Ноутбуки', image:'macbook-air.webp'},
+];
+---
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{titles[path] ? titles[path] + ' — BV13' : 'BV13 — техника Apple'}</title>
+</head>
+<body>
+  <a class="skip-link" href="#app">К содержанию</a>
+  <div class="scroll-meter" aria-hidden="true"><i></i></div>
+  <header class="glass-nav store-nav">
+    <a class="brand" href="/" aria-label="BV13 — главная">BV<span>13</span></a>
+    <nav aria-label="Категории">
+      {['AirPods', 'iPhone', 'iPad', 'Mac'].map(category =>
+        <a href={'/catalog?category=' + category} data-category-link={category} aria-current={path === '/catalog' && Astro.url.searchParams.get('category') === category ? 'page' : undefined}>{category}</a>
+      )}
+    </nav>
+    <div class="nav-tools">
+      <button id="open-search" class="icon-button" type="button" aria-label="Поиск" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.2 15.2 4.8 4.8"/></svg>
+      </button>
+      <a class="icon-button" href="/cart" aria-label="Корзина" aria-current={path === '/cart' ? 'page' : undefined}>
+        <svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M8.5 8V7.5a3.5 3.5 0 0 1 7 0V8"/></svg>
+        <b id="count"></b>
+      </a>
+    </div>
+  </header>
+  <dialog id="store-search" aria-labelledby="search-title">
+    <form action="/catalog" role="search" autocomplete="off">
+      <label id="search-title" for="store-query">Поиск по каталогу</label>
+      <div class="search-controls">
+        <input id="store-query" name="q" type="search" placeholder="Например, iPhone 17" autocomplete="off" autofocus>
+        <button type="submit">Найти</button>
+        <button type="button" id="close-search" aria-label="Закрыть поиск">×</button>
+      </div>
+    </form>
+    <div id="search-results" class="search-suggestions" aria-live="polite"></div>
+  </dialog>
+  <dialog id="quick-buy" aria-labelledby="quick-buy-title">
+    <form id="quick-form">
+      <h2 id="quick-buy-title"></h2>
+      <label>Комплектация<select id="quick-variant" required></select></label>
+      <div class="product-actions">
+        <button type="submit" class="primary">Добавить в корзину</button>
+        <button type="button" id="close-quick-buy">Отмена</button>
+      </div>
+    </form>
+  </dialog>
+  {path === '/cart' && <dialog id="order-success" aria-labelledby="order-success-title" aria-describedby="order-success-copy">
+    <h2 id="order-success-title">Ваш заказ принят</h2>
+    <p id="order-success-copy">С вами свяжется сотрудник магазина.</p>
+    <p class="order-success-note" hidden></p>
+    <form method="dialog"><button class="primary" autofocus>Готово</button></form>
+  </dialog>}
+  <main id="app" class:list={{'store-home':home}} tabindex="-1">
+    {home && <section class="stage studio-stage">
+      <div class="sticky">
+        <div class="intro">
+          <p class="eyebrow"><span></span> AirPods Pro 3</p>
+          <h1>Ближе<br><em>к музыке.</em></h1>
+          <div class="hero-feature">
+            <strong>Активное шумоподавление</strong>
+            <p>По тестам Apple, AirPods Pro 3 подавляют до двух раз больше шума, чем AirPods Pro 2.</p>
+          </div>
+          <div class="hero-actions"><a class="button primary" href="/product/airpods-pro-3">Выбрать AirPods</a><a class="stage-details" href="#airpods-details">Что изменилось</a></div>
+        </div>
+        <div class="scene">
+          <div class="product-film">
+            <picture><source media="(prefers-reduced-motion: reduce)" srcset="/media/airpods-profile-open.webp"><img alt="AirPods Pro 3" fetchpriority="high" src="/media/airpods-profile-closed.webp" width="640" height="640"></picture>
+            <canvas width="640" height="640" aria-hidden="true"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>}
+    {home && <>
+      <section class="airpods-story" id="airpods-details" aria-labelledby="airpods-story-title">
+        <div class="shell story-layout">
+          <div class="story-image">
+            <img src="/media/airpods-apple-profile.webp" alt="AirPods Pro 3 в профиль, официальное изображение Apple" loading="lazy" decoding="async">
+          </div>
+          <div class="story-copy">
+            <p class="eyebrow">Что изменилось в AirPods Pro 3</p>
+            <h2 id="airpods-story-title">Слышно <em>больше.</em></h2>
+            <p>Обновлённая акустика глубже передаёт басы и чётче выделяет голос. Персонализированное пространственное аудио учитывает форму ушей.</p>
+            <dl class="story-metrics">
+              <div><dt>До 2×</dt><dd>больше подавляемого шума по сравнению с AirPods Pro 2</dd></div>
+              <div><dt>До 8 ч</dt><dd>музыки на одном заряде с активным шумоподавлением</dd></div>
+            </dl>
+            <a class="underlink" href="https://www.apple.com/airpods-pro/">Характеристики и условия тестирования Apple</a>
+          </div>
+        </div>
+      </section>
+      <section class="shell collection-section" aria-labelledby="collections-title">
+        <div class="section-heading">
+          <div><h2 id="collections-title">Найдите своё.</h2><p>Выберите категорию или введите название модели.</p></div>
+          <div class="collection-actions">
+            <form class="catalog-search" action="/catalog" role="search" aria-label="Поиск техники" autocomplete="off">
+              <label for="home-query" class="visually-hidden">Название модели</label>
+              <input id="home-query" name="q" type="search" placeholder="Например, iPhone 17 Pro" autocomplete="off">
+              <button type="submit">Найти</button>
+            </form>
+            <div id="home-suggestions" class="search-suggestions" aria-live="polite" hidden></div>
+          </div>
+        </div>
+        <div class="collection-grid">
+          {collections.map(collection=><a href={'/catalog?category='+collection.name} class="collection-tile">
+            <div><small>{collection.detail}</small><strong>{collection.name}</strong></div>
+            <img src={'/media/'+collection.image} alt="" loading="lazy" decoding="async">
+          </a>)}
+        </div>
+      </section>
+    </>}
+    <section id="content" class="shell"><p>Загрузка каталога…</p></section>
+    {home && <section class="shell shop-process" aria-labelledby="process-title">
+      <div>
+        <h2 id="process-title">От модели<br>к заказу.</h2>
+        <p>Соберите корзину или напишите нам, если нужна помощь с выбором.</p>
+        <a class="button" href="https://t.me/vb_094">Написать в Telegram</a>
+      </div>
+      <ol>
+        <li><strong>Выберите комплектацию</strong><span>Сравните модели и добавьте нужный цвет и объём памяти в корзину.</span></li>
+        <li><strong>Оставьте контакты</strong><span>Продавец свяжется с вами, чтобы уточнить цену, наличие и детали заказа.</span></li>
+      </ol>
+    </section>}
+  </main>
+  <a id="compare-dock" href="/compare" hidden><span>Сравнить</span><b></b></a>
+  <footer class="store-footer">
+    <div class="footer-identity"><a class="brand" href="/" aria-label="BV13 — главная">BV<span>13</span></a><p>Техника Apple в наличии и под заказ</p></div>
+    <nav class="footer-links" aria-label="Ссылки магазина">
+      <a href="/catalog">Каталог</a><a href="/compare">Сравнение</a><a href="https://t.me/bv13_shop">Канал BV13</a><a href="https://t.me/vb_094">Написать продавцу</a>
+    </nav>
+  </footer>
+  <script>import '../../app.js';</script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "iphone-16",
+    "category": "iPhone",
+    "name": "iPhone 16",
+    "finish": "#91a0ce",
+    "specs": {
+      "Экран": "6,1″",
+      "Чип": "A18",
+      "Вес": "170 г"
+    },
+    "variants": [
+      {
+        "id": "iphone-16-128",
+        "label": "128 ГБ · Ультрамарин",
+        "price": 849
+      }
+    ],
+    "currency": "USD"
+  },
+  {
+    "id": "iphone-16-plus",
+    "category": "iPhone",
+    "name": "iPhone 16 Plus",
+    "finish": "#a4b7b0",
+    "specs": {
+      "Экран": "6,7″",
+      "Чип": "A18",
+      "Вес": "199 г"
+    },
+    "variants": [
+      {
+        "id": "iphone-16-plus-128",
+        "label": "128 ГБ · Бирюзовый",
+        "price": 999
+      }
+    ],
+    "currency": "USD"
+  },
+  {
+    "id": "iphone-16-pro",
+    "category": "iPhone",
+    "name": "iPhone 16 Pro",
+    "finish": "#c3a68a",
+    "specs": {
+      "Экран": "6,3″",
+      "Чип": "A18 Pro",
+      "Вес": "199 г"
+    },
+    "variants": [
+      {
+        "id": "iphone-16-pro-256",
+        "label": "256 ГБ · Песочный титан",
+        "price": 1249
+      }
+    ],
+    "currency": "USD"
+  },
+  {
+    "id": "airpods-pro-3",
+    "category": "AirPods",
+    "name": "AirPods Pro 3",
+    "specs": {
+      "Чип": "Apple H2",
+      "Шумоподавление": "Активное, с адаптивным режимом",
+      "Прослушивание": "До 8 часов с активным шумоподавлением",
+      "Датчик пульса": "Для тренировок с совместимым iPhone",
+      "Защита": "IP57",
+      "Амбушюры": "Пять размеров",
+      "Кейс": "MagSafe · USB-C"
+    },
+    "variants": [
+      {
+        "id": "airpods-pro-3-usbc",
+        "label": "MagSafe · USB-C",
+        "price": 249
+      }
+    ],
+    "currency": "USD"
+  },
+  {
+    "id": "ipad-air",
+    "category": "iPad",
+    "name": "iPad Air 11″ (M3, 2025)",
+    "finish": "#9296a6",
+    "specs": {
+      "Экран": "11″",
+      "Чип": "M3"
+    },
+    "variants": [
+      {
+        "id": "ipad-air-128",
+        "label": "128 ГБ · Wi-Fi",
+        "price": 699
+      }
+    ],
+    "currency": "USD"
+  },
+  {
+    "id": "macbook-air",
+    "category": "Mac",
+    "name": "MacBook Air",
+    "finish": "#8b9ba8",
+    "specs": {
+      "Экран": "13,6″",
+      "Чип": "M4",
+      "Вес": "1,24 кг"
+    },
+    "variants": [
+      {
+        "id": "macbook-air-256",
+        "label": "16 ГБ · SSD 256 ГБ",
+        "price": 1149
+      }
+    ],
+    "currency": "USD"
+  }
+]

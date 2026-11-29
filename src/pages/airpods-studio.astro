@@ -1,0 +1,31 @@
+---
+import '../../style.css';
+import '../../storefront.css';
+---
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AirPods Pro 3 — студийный кадр BV13</title>
+</head>
+<body>
+  <header class="glass-nav">
+    <a class="brand" href="/">BV<span>13</span></a>
+    <nav aria-label="Основная навигация"><a href="/">Главная</a><a href="/catalog">Каталог</a></nav>
+  </header>
+  <main class="studio">
+    <div class="intro">
+      <p class="eyebrow">AirPods Pro 3</p>
+      <h1>Ближе<br>к музыке.</h1>
+      <p>Активное шумоподавление и до восьми часов прослушивания на одном заряде.</p>
+    </div>
+    <img src="/media/airpods-studio.png" width="1200" height="1000" alt="Открытый кейс AirPods Pro 3 и два наушника при студийном освещении">
+  </main>
+</body>
+</html>
+<style>
+  .studio {min-height:100svh;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:4vw;align-items:center;padding:100px 6vw 40px;background:#080807}
+  .studio img {width:100%;height:auto;display:block;border-radius:24px}
+  @media(max-width:650px){.studio{grid-template-columns:1fr;min-height:auto;padding-top:105px;gap:24px}}
+</style>

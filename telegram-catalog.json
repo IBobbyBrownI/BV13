@@ -1,0 +1,317 @@
+[
+  {
+    "id": "iphone-17",
+    "name": "iPhone 17",
+    "category": "iPhone",
+    "currency": "USD",
+    "source": "https://t.me/bv13_shop/60",
+    "checkedAt": "2026-11-01",
+    "specs": {},
+    "variants": [
+      {
+        "id": "iphone-17-1",
+        "label": "512 ГБ · Black · eSIM",
+        "price": 1085
+      },
+      {
+        "id": "iphone-17-2",
+        "label": "512 ГБ · White · eSIM",
+        "price": 1080
+      },
+      {
+        "id": "iphone-17-3",
+        "label": "512 ГБ · Mist Blue · eSIM",
+        "price": 1105
+      },
+      {
+        "id": "iphone-17-4",
+        "label": "256 ГБ · Black · eSIM+SIM",
+        "price": 980
+      },
+      {
+        "id": "iphone-17-5",
+        "label": "256 ГБ · Lavender · eSIM+SIM",
+        "price": 980
+      },
+      {
+        "id": "iphone-17-6",
+        "label": "256 ГБ · Mist Blue · eSIM+SIM",
+        "price": 975
+      },
+      {
+        "id": "iphone-17-7",
+        "label": "256 ГБ · Sage · eSIM+SIM",
+        "price": 975
+      },
+      {
+        "id": "iphone-17-8",
+        "label": "256 ГБ · White · eSIM+SIM",
+        "price": 980
+      },
+      {
+        "id": "iphone-17-9",
+        "label": "512 ГБ · Black · eSIM+SIM",
+        "price": 1150
+      },
+      {
+        "id": "iphone-17-10",
+        "label": "512 ГБ · Lavender · eSIM+SIM",
+        "price": 1170
+      },
+      {
+        "id": "iphone-17-11",
+        "label": "512 ГБ · Mist Blue · eSIM+SIM",
+        "price": 1150
+      }
+    ]
+  },
+  {
+    "id": "iphone-17-pro",
+    "name": "iPhone 17 Pro",
+    "category": "iPhone",
+    "currency": "USD",
+    "source": "https://t.me/bv13_shop/60",
+    "checkedAt": "2026-11-01",
+    "specs": {},
+    "variants": [
+      {
+        "id": "iphone-17-pro-1",
+        "label": "256 ГБ · Cosmic Orange · eSIM",
+        "price": 1180
+      },
+      {
+        "id": "iphone-17-pro-2",
+        "label": "256 ГБ · Deep Blue · eSIM",
+        "price": 1195
+      },
+      {
+        "id": "iphone-17-pro-3",
+        "label": "256 ГБ · Silver · eSIM",
+        "price": 1240
+      },
+      {
+        "id": "iphone-17-pro-4",
+        "label": "512 ГБ · Deep Blue · eSIM",
+        "price": 1410
+      },
+      {
+        "id": "iphone-17-pro-5",
+        "label": "512 ГБ · Silver · eSIM",
+        "price": 1395
+      },
+      {
+        "id": "iphone-17-pro-6",
+        "label": "256 ГБ · Cosmic Orange · eSIM+SIM",
+        "price": 1205
+      },
+      {
+        "id": "iphone-17-pro-7",
+        "label": "256 ГБ · Deep Blue · eSIM+SIM",
+        "price": 1240
+      },
+      {
+        "id": "iphone-17-pro-8",
+        "label": "256 ГБ · Silver · eSIM+SIM",
+        "price": 1285
+      }
+    ]
+  },
+  {
+    "id": "iphone-17-pro-max",
+    "name": "iPhone 17 Pro Max",
+    "category": "iPhone",
+    "currency": "USD",
+    "source": "https://t.me/bv13_shop/60",
+    "checkedAt": "2026-11-01",
+    "specs": {},
+    "variants": [
+      {
+        "id": "iphone-17-pro-max-1",
+        "label": "256 ГБ · Cosmic Orange · eSIM",
+        "price": 1235
+      },
+      {
+        "id": "iphone-17-pro-max-2",
+        "label": "256 ГБ · Deep Blue · eSIM",
+        "price": 1245
+      },
+      {
+        "id": "iphone-17-pro-max-3",
+        "label": "256 ГБ · Silver · eSIM",
+        "price": 1295
+      },
+      {
+        "id": "iphone-17-pro-max-4",
+        "label": "512 ГБ · Deep Blue · eSIM",
+        "price": 1440
+      },
+      {
+        "id": "iphone-17-pro-max-5",
+        "label": "512 ГБ · Silver · eSIM",
+        "price": 1510
+      },
+      {
+        "id": "iphone-17-pro-max-6",
+        "label": "256 ГБ · Cosmic Orange · eSIM+SIM",
+        "price": 1300
+      },
+      {
+        "id": "iphone-17-pro-max-7",
+        "label": "256 ГБ · Deep Blue · eSIM+SIM",
+        "price": 1315
+      },
+      {
+        "id": "iphone-17-pro-max-8",
+        "label": "256 ГБ · Silver · eSIM+SIM",
+        "price": 1430
+      }
+    ]
+  },
+  {
+    "id": "iphone-18-pro",
+    "name": "iPhone 18 Pro",
+    "category": "iPhone",
+    "currency": "USD",
+    "source": "https://t.me/bv13_shop/60",
+    "checkedAt": "2026-11-01",
+    "specs": {},
+    "variants": [
+      {
+        "id": "iphone-18-pro-1",
+        "label": "256 ГБ · Black · eSIM",
+        "price": 1390
+      },
+      {
+        "id": "iphone-18-pro-2",
+        "label": "256 ГБ · Burgundy · eSIM",
+        "price": 1385
+      },
+      {
+        "id": "iphone-18-pro-3",
+        "label": "256 ГБ · Glacier · eSIM",
+        "price": 1390
+      },
+      {
+        "id": "iphone-18-pro-4",
+        "label": "512 ГБ · Black · eSIM",
+        "price": 1600
+      },
+      {
+        "id": "iphone-18-pro-5",
+        "label": "512 ГБ · Burgundy · eSIM",
+        "price": 1605
+      },
+      {
+        "id": "iphone-18-pro-6",
+        "label": "512 ГБ · Glacier · eSIM",
+        "price": 1650
+      },
+      {
+        "id": "iphone-18-pro-7",
+        "label": "512 ГБ · Silver · eSIM",
+        "price": 1630
+      },
+      {
+        "id": "iphone-18-pro-8",
+        "label": "256 ГБ · Black · eSIM+SIM",
+        "price": 1505
+      },
+      {
+        "id": "iphone-18-pro-9",
+        "label": "256 ГБ · Burgundy · eSIM+SIM",
+        "price": 1555
+      },
+      {
+        "id": "iphone-18-pro-10",
+        "label": "256 ГБ · Glacier · eSIM+SIM",
+        "price": 1495
+      },
+      {
+        "id": "iphone-18-pro-11",
+        "label": "256 ГБ · Silver · eSIM+SIM",
+        "price": 1505
+      },
+      {
+        "id": "iphone-18-pro-12",
+        "label": "512 ГБ · Black · eSIM+SIM",
+        "price": 1715
+      },
+      {
+        "id": "iphone-18-pro-13",
+        "label": "512 ГБ · Burgundy · eSIM+SIM",
+        "price": 1775
+      },
+      {
+        "id": "iphone-18-pro-14",
+        "label": "512 ГБ · Glacier · eSIM+SIM",
+        "price": 1750
+      }
+    ]
+  },
+  {
+    "id": "iphone-18-pro-max",
+    "name": "iPhone 18 Pro Max",
+    "category": "iPhone",
+    "currency": "USD",
+    "source": "https://t.me/bv13_shop/60",
+    "checkedAt": "2026-11-01",
+    "specs": {},
+    "variants": [
+      {
+        "id": "iphone-18-pro-max-1",
+        "label": "256 ГБ · Black · eSIM",
+        "price": 1560
+      },
+      {
+        "id": "iphone-18-pro-max-2",
+        "label": "256 ГБ · Burgundy · eSIM",
+        "price": 1620
+      },
+      {
+        "id": "iphone-18-pro-max-3",
+        "label": "256 ГБ · Glacier · eSIM",
+        "price": 1590
+      },
+      {
+        "id": "iphone-18-pro-max-4",
+        "label": "256 ГБ · Silver · eSIM",
+        "price": 1555
+      },
+      {
+        "id": "iphone-18-pro-max-5",
+        "label": "512 ГБ · Black · eSIM",
+        "price": 1810
+      },
+      {
+        "id": "iphone-18-pro-max-6",
+        "label": "512 ГБ · Burgundy · eSIM",
+        "price": 1810
+      },
+      {
+        "id": "iphone-18-pro-max-7",
+        "label": "256 ГБ · Black · eSIM+SIM",
+        "price": 1575
+      },
+      {
+        "id": "iphone-18-pro-max-8",
+        "label": "256 ГБ · Burgundy · eSIM+SIM",
+        "price": 1715
+      },
+      {
+        "id": "iphone-18-pro-max-9",
+        "label": "256 ГБ · Silver · eSIM+SIM",
+        "price": 1560
+      },
+      {
+        "id": "iphone-18-pro-max-10",
+        "label": "512 ГБ · Black · eSIM+SIM",
+        "price": 1840
+      },
+      {
+        "id": "iphone-18-pro-max-11",
+        "label": "512 ГБ · Burgundy · eSIM+SIM",
+        "price": 1900
+      }
+    ]
+  }
+]

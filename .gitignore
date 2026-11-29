@@ -1,0 +1,15 @@
+node_modules/
+/data/*
+!/data/airpods-pro-3.usdz
+!/data/airpods-studio/
+/data/airpods-studio/*
+!/data/airpods-studio/airpods-pro-3.blend
+!/data/airpods-studio/airpods-motion.blend
+!/data/airpods-studio/airpods-pro-3.png
+.env
+.playwright-mcp/
+dist/
+.astro/
+__pycache__/
+/걄/
+/BV13.bundle

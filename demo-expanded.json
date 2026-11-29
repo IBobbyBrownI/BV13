@@ -1,0 +1,139 @@
+[
+  {
+    "id": "iphone-duo",
+    "category": "iPhone",
+    "name": "iPhone Duo",
+    "currency": "USD",
+    "specs": {},
+    "variants": [
+      {"id":"iphone-duo-256-white","label":"256 ГБ · Star White","price":2099},
+      {"id":"iphone-duo-256-night","label":"256 ГБ · Night Sky","price":2099}
+    ]
+  },
+  {
+    "id": "macbook-air-15",
+    "category": "Mac",
+    "name": "MacBook Air 15″",
+    "currency": "USD",
+    "specs": {},
+    "variants": [
+      {
+        "id": "macbook-air-15-base",
+        "label": "M4 · 16 ГБ · SSD 256 ГБ",
+        "price": 1349
+      }
+    ]
+  },
+  {
+    "id": "macbook-pro-14",
+    "category": "Mac",
+    "name": "MacBook Pro 14″",
+    "currency": "USD",
+    "specs": {},
+    "variants": [
+      {
+        "id": "macbook-pro-14-base",
+        "label": "M4 · 16 ГБ · SSD 512 ГБ",
+        "price": 1749
+      }
+    ]
+  },
+  {
+    "id": "mac-mini",
+    "category": "Mac",
+    "name": "Mac mini M4",
+    "currency": "USD",
+    "specs": {},
+    "variants": [
+      {
+        "id": "mac-mini-base",
+        "label": "16 ГБ · SSD 256 ГБ",
+        "price": 679
+      }
+    ]
+  },
+  {
+    "id": "ipad-a16",
+    "category": "iPad",
+    "name": "iPad 11″ (A16)",
+    "currency": "USD",
+    "specs": {},
+    "variants": [
+      {
+        "id": "ipad-a16-base",
+        "label": "128 ГБ · Wi‑Fi",
+        "price": 419
+      }
+    ]
+  },
+  {
+    "id": "ipad-mini",
+    "category": "iPad",
+    "name": "iPad mini (A17 Pro)",
+    "currency": "USD",
+    "specs": {},
+    "variants": [
+      {
+        "id": "ipad-mini-base",
+        "label": "128 ГБ · Wi‑Fi",
+        "price": 549
+      }
+    ]
+  },
+  {
+    "id": "ipad-pro",
+    "category": "iPad",
+    "name": "iPad Pro 11″ (M4)",
+    "currency": "USD",
+    "specs": {},
+    "variants": [
+      {
+        "id": "ipad-pro-base",
+        "label": "256 ГБ · Wi‑Fi",
+        "price": 1049
+      }
+    ]
+  },
+  {
+    "id": "airpods-3",
+    "category": "AirPods",
+    "name": "AirPods 3",
+    "currency": "USD",
+    "specs": {},
+    "variants": [
+      {
+        "id": "airpods-3-base",
+        "label": "Зарядный футляр MagSafe",
+        "price": 129
+      }
+    ]
+  },
+  {
+    "id": "airpods-4",
+    "category": "AirPods",
+    "name": "AirPods 4 с шумоподавлением",
+    "currency": "USD",
+    "specs": {},
+    "variants": [
+      {
+        "id": "airpods-4-base",
+        "label": "Зарядный футляр USB‑C",
+        "price": 189
+      }
+    ]
+  },
+  {
+    "id": "airpods-max",
+    "category": "AirPods",
+    "name": "AirPods Max (USB‑C)",
+    "currency": "USD",
+    "specs": {},
+    "variants": [
+      {
+        "id": "airpods-max-base",
+        "label": "USB‑C · Midnight",
+        "price": 549
+      }
+    ]
+  }
+]

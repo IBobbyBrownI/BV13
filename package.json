@@ -1,0 +1,17 @@
+{
+  "name": "bv13",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "astro build",
+    "prestart": "npm run build",
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@astrojs/node": "^11.1.14",
+    "astro": "^7.4.13"
+  }
+}
